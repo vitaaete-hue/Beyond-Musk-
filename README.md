@@ -1,12 +1,27 @@
-# Beyond-Musk-
-“This is the project to understand the universe by upgrading myself first.”
-# Beyond-Musk
+ # Beyond-Musk
 
-Human 2.0 Project  
-목표: 우주를 이해하기 위해 나 자신부터 업그레이드한다.
+**Human 2.0 Project**  
+우주를 이해하기 위해, 먼저 나 자신부터 업그레이드한다.
 
-## Current Status
-- Day 1: 시스템 시작
+## Core Mission
+- 세상의 모든 것을 최대한 객관적으로 관찰한다.
+- 나의 본질을 이해한다.
+- 고통을 신호로 받아들이되, 그것에 지배당하지 않는다.
+- Musk를 뛰어넘는 길을 찾는다.
 
-## Core Goal
-세상의 모든 것을 객관적으로 관찰하고, 우주의 본질을 이해한다.
+## Current Status (Day 2)
+- 2026년 5월 20일: Project 공식 시작
+- Repo 생성 완료
+- Daily 기록 시스템 시작
+- 수능 공부 지속 중
+
+## Rules (Musk식)
+- 매일 최소 실행량은 반드시 지킨다
+- 컨디션이 나쁠 때도 기록은 한다
+- 변명 대신 행동으로 증명한다
+- "나중에"라는 말 금지
+
+## Next Milestones
+- GitHub에 의미 있는 첫 프로젝트 v0.1 완성
+- 수능 안정적 합격선 확보
+- 첫 수익 경험 만들기
